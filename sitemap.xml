@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://biyonik.github.io/irondoku-privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biyonik.github.io/irondoku-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biyonik.github.io/irondoku-privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biyonik.github.io/irondoku-privacy/"/>
+  </url>
+  <url>
+    <loc>https://biyonik.github.io/irondoku-privacy/tr/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://biyonik.github.io/irondoku-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://biyonik.github.io/irondoku-privacy/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://biyonik.github.io/irondoku-privacy/"/>
+  </url>
+</urlset>

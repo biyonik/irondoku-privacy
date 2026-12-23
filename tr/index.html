@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irondoku gizlilik politikası</title>
+<meta name="description" content="Irondoku bulmaca oyununda hangi veriler telefonunuzda kalıyor, reklam, istatistik ve çökme raporları için Google’a ne gidiyor, bunu nasıl durdurursunuz.">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#1a1a1f">
+<link rel="canonical" href="https://biyonik.github.io/irondoku-privacy/tr/">
+<link rel="alternate" hreflang="en" href="https://biyonik.github.io/irondoku-privacy/">
+<link rel="alternate" hreflang="tr" href="https://biyonik.github.io/irondoku-privacy/tr/">
+<link rel="alternate" hreflang="x-default" href="https://biyonik.github.io/irondoku-privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Irondoku">
+<meta property="og:title" content="Irondoku gizlilik politikası">
+<meta property="og:description" content="Irondoku bulmaca oyununda hangi veriler telefonunuzda kalıyor, reklam, istatistik ve çökme raporları için Google’a ne gidiyor, bunu nasıl durdurursunuz.">
+<meta property="og:url" content="https://biyonik.github.io/irondoku-privacy/tr/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:image" content="https://biyonik.github.io/irondoku-privacy/assets/img/og-tr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kızgın bir ocağın üstünde “Irondoku gizlilik politikası” yazısı">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/boldonse-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/funnel-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/contents.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#policy">Politikaya geç</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+<symbol id="tile-iron" viewBox="0 0 51 51"><rect class="tile-shadow" x="3" y="3" width="48" height="48" rx="4"/><rect width="48" height="48" rx="4" fill="#5c5c68"/><path d="M4 0h40a4 4 0 0 1 4 4H0a4 4 0 0 1 4-4z" fill="#7a7a86"/><path d="M8.5 34a15.5 15.5 0 0 1 31 0" fill="none" stroke="#1a1a1f" stroke-width="8"/><path d="M8.5 34a15.5 15.5 0 0 1 31 0" fill="none" stroke="#a9b1c0" stroke-width="4"/><path d="M24 34H14.5" stroke="#1a1a1f" stroke-width="6" stroke-linecap="round"/><path d="M24 34H14.5" stroke="#faf6f0" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="tile-steel" viewBox="0 0 51 51"><rect class="tile-shadow" x="3" y="3" width="48" height="48" rx="4"/><rect width="48" height="48" rx="4" fill="#8e97a8"/><path d="M4 0h40a4 4 0 0 1 4 4H0a4 4 0 0 1 4-4z" fill="#c9d0dc"/><path d="M8.5 34a15.5 15.5 0 0 1 31 0" fill="none" stroke="#1a1a1f" stroke-width="8"/><path d="M8.5 34a15.5 15.5 0 0 1 31 0" fill="none" stroke="#ffd23f" stroke-width="4"/><path d="M24 34V24" stroke="#1a1a1f" stroke-width="6" stroke-linecap="round"/><path d="M24 34V24" stroke="#faf6f0" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="tile-rust" viewBox="0 0 51 51"><rect class="tile-shadow" x="3" y="3" width="48" height="48" rx="4"/><rect width="48" height="48" rx="4" fill="#c4633d"/><path d="M4 0h40a4 4 0 0 1 4 4H0a4 4 0 0 1 4-4z" fill="#d98560"/><path d="M6 10h4v4H6zM39 40h4v4h-4zM12 41h3v3h-3z" fill="#8a3f22"/><path d="M8.5 34a15.5 15.5 0 0 1 31 0" fill="none" stroke="#1a1a1f" stroke-width="8"/><path d="M8.5 34a15.5 15.5 0 0 1 31 0" fill="none" stroke="#ff4d2e" stroke-width="4"/><path d="M24 34l7.5-6.5" stroke="#1a1a1f" stroke-width="6" stroke-linecap="round"/><path d="M24 34l7.5-6.5" stroke="#faf6f0" stroke-width="3" stroke-linecap="round"/></symbol>
+</svg>
+<header class="hero">
+<div class="bar">
+<p class="brand"><svg class="mark" viewBox="0 0 34 50" aria-hidden="true" focusable="false"><path d="M3 3h15v31h16v16H3z" fill="#c4633d"/><path d="M0 0h15v15H0zM0 16h15v15H0zM0 32h15v15H0z" fill="#8e97a8"/><path d="M16 32h15v15H16z" fill="#ff4d2e"/><path d="M16 32h15v3H16z" fill="#ffd23f"/></svg><span>IRONDOKU</span></p>
+<nav class="langs" aria-label="Dil">
+<a href="../" lang="en" hreflang="en">English</a>
+<a href="./" aria-current="page" lang="tr" hreflang="tr">Türkçe</a>
+</nav>
+</div>
+<div class="title">
+<h1>Gizlilik politikası</h1>
+<p class="lede">Irondoku, Android için bir blok bulmaca oyunudur. Bu sayfa oyunun hangi verileri işlediğini, bunları başka kimin aldığını ve nasıl durdurabileceğinizi anlatır.</p>
+<dl class="meta">
+<div><dt>Sürüm</dt><dd>1.0</dd></div>
+<div><dt>Yürürlük</dt><dd><time datetime="2026-12-24">24 Aralık 2026</time></dd></div>
+<div><dt>Kapsam</dt><dd>Irondoku, Android sürümü</dd></div>
+</dl>
+<ul class="quick" role="list">
+<li><a href="#choices">Tercihlerinizi değiştirin</a></li>
+<li><a href="#deletion">Verilerinizi silin</a></li>
+<li><a href="#contact">İletişim</a></li>
+</ul>
+</div>
+<img class="forge" src="../assets/img/forge.svg" width="6400" height="300" alt="">
+</header>
+<div class="page">
+<nav class="toc" aria-label="İçindekiler">
+<p class="toc-title" aria-hidden="true">İçindekiler</p>
+<ol role="list">
+<li><a href="#summary"><span class="n">1</span><span>Kısaca</span></a></li>
+<li><a href="#responsible"><span class="n">2</span><span>Kim sorumlu</span></a></li>
+<li><a href="#on-device"><span class="n">3</span><span>Telefonunuzda kalanlar</span></a></li>
+<li><a href="#ads"><span class="n">4</span><span>Reklamlar</span></a></li>
+<li><a href="#statistics"><span class="n">5</span><span>Kullanım istatistikleri</span></a></li>
+<li><a href="#crash-reports"><span class="n">6</span><span>Çökme raporları</span></a></li>
+<li><a href="#data-table"><span class="n">7</span><span>Bir bakışta veriler</span></a></li>
+<li><a href="#legal-grounds"><span class="n">8</span><span>Amaçlar ve hukuki sebepler</span></a></li>
+<li><a href="#choices"><span class="n">9</span><span>Tercihleriniz ve nasıl değiştireceğiniz</span></a></li>
+<li><a href="#recipients"><span class="n">10</span><span>Veriler kime, nereye gidiyor</span></a></li>
+<li><a href="#retention"><span class="n">11</span><span>Veriler ne kadar saklanıyor</span></a></li>
+<li><a href="#security"><span class="n">12</span><span>Güvenlik</span></a></li>
+<li><a href="#children"><span class="n">13</span><span>Çocuklar</span></a></li>
+<li><a href="#rights"><span class="n">14</span><span>Haklarınız</span></a></li>
+<li><a href="#deletion"><span class="n">15</span><span>Verilerinizi silmek</span></a></li>
+<li><a href="#this-site"><span class="n">16</span><span>Bu internet sitesi</span></a></li>
+<li><a href="#changes"><span class="n">17</span><span>Bu politikadaki değişiklikler</span></a></li>
+<li><a href="#contact"><span class="n">18</span><span>İletişim</span></a></li>
+</ol>
+</nav>
+<main id="policy" tabindex="-1">
+<nav class="toc-small" aria-label="İçindekiler">
+<details>
+<summary>İçindekiler</summary>
+<ol role="list">
+<li><a href="#summary"><span class="n">1</span><span>Kısaca</span></a></li>
+<li><a href="#responsible"><span class="n">2</span><span>Kim sorumlu</span></a></li>
+<li><a href="#on-device"><span class="n">3</span><span>Telefonunuzda kalanlar</span></a></li>
+<li><a href="#ads"><span class="n">4</span><span>Reklamlar</span></a></li>
+<li><a href="#statistics"><span class="n">5</span><span>Kullanım istatistikleri</span></a></li>
+<li><a href="#crash-reports"><span class="n">6</span><span>Çökme raporları</span></a></li>
+<li><a href="#data-table"><span class="n">7</span><span>Bir bakışta veriler</span></a></li>
+<li><a href="#legal-grounds"><span class="n">8</span><span>Amaçlar ve hukuki sebepler</span></a></li>
+<li><a href="#choices"><span class="n">9</span><span>Tercihleriniz ve nasıl değiştireceğiniz</span></a></li>
+<li><a href="#recipients"><span class="n">10</span><span>Veriler kime, nereye gidiyor</span></a></li>
+<li><a href="#retention"><span class="n">11</span><span>Veriler ne kadar saklanıyor</span></a></li>
+<li><a href="#security"><span class="n">12</span><span>Güvenlik</span></a></li>
+<li><a href="#children"><span class="n">13</span><span>Çocuklar</span></a></li>
+<li><a href="#rights"><span class="n">14</span><span>Haklarınız</span></a></li>
+<li><a href="#deletion"><span class="n">15</span><span>Verilerinizi silmek</span></a></li>
+<li><a href="#this-site"><span class="n">16</span><span>Bu internet sitesi</span></a></li>
+<li><a href="#changes"><span class="n">17</span><span>Bu politikadaki değişiklikler</span></a></li>
+<li><a href="#contact"><span class="n">18</span><span>İletişim</span></a></li>
+</ol>
+</details>
+</nav>
+<section class="sec sec-first">
+<div class="head"><a class="no" href="#summary" aria-label="Bölüm 1, Kısaca: bu bölümün bağlantısı">1</a><h2 id="summary">Kısaca</h2></div>
+<div class="body">
+<p>Oyunda hesap açılmaz, satın alınacak bir şey de yoktur. Kendi sunucum olmadığı için oyun, kayıtlı oyunlarınızı hiçbir yere göndermez. Gönderdiği veriler Google’a gider ve bunun iki nedeni vardır: oyunun masrafını karşılayan reklamlar ve, izin verirseniz, kullanım istatistikleri ile çökme raporları.</p>
+<ul class="gauges" role="list">
+<li><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-iron"/></svg><div><h3>Telefonunuzda kalır</h3><p>İlerlemeniz, jetonlarınız, ayarlarınız ve kayıtlı oyunlarınız. Android yedeklemesi açıksa Google Hesabınızda da bir kopya bulunabilir. <a href="#on-device">Bölüm 3</a></p></div></li>
+<li><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-steel"/></svg><div><h3>Yalnızca izin verirseniz çıkar</h3><p>Kullanım istatistikleri ve çökme raporları. Siz onaylayana kadar ikisi de kapalıdır; oyunun ayarlarındaki anahtarla yeniden kapatabilirsiniz. <a href="#statistics">Bölüm 5 ve 6</a></p></div></li>
+<li><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-rust"/></svg><div><h3>Reklam yüklenirken çıkar</h3><p>IP adresiniz, reklam kimliğiniz ve diğer cihaz kimlikleri, reklamla etkileşiminiz ve reklam yazılımının, kendi çökme kayıtları dahil, teknik verileri. Oyun her açılışta izin formu gerekip gerekmediğini sorarken de IP adresiniz Google’a ulaşır. <a href="#ads">Bölüm 4</a></p></div></li>
+</ul>
+<p>Oyun sizden adınızı, <span class="nb">e-posta</span> adresinizi, rehberinizi, fotoğraflarınızı, kameranızı, mikrofonunuzu ya da kesin konumunuzu hiçbir zaman istemez.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#responsible" aria-label="Bölüm 2, Kim sorumlu: bu bölümün bağlantısı">2</a><h2 id="responsible">Kim sorumlu</h2></div>
+<div class="body">
+<p>Irondoku’yu Türkiye’de yaşayan bağımsız geliştirici Ahmet Altun yapıyor ve yayımlıyor. Arkasında bir şirket yok. Bu sayfada “ben” Ahmet Altun’u, “siz” oyunu oynayan kişiyi anlatır. Burada açıklanan veri işleme faaliyetleri bakımından 6698 sayılı Kişisel Verilerin Korunması Kanunu’na (KVKK) göre veri sorumlusu, Avrupa Birliği Genel Veri Koruma Tüzüğü’ne (GDPR) göre “controller” benim.</p>
+<p>Reklamlarda Google da topladığı veriyi nasıl kullanacağına kendisi karar verir. Aradaki farkı <a href="#recipients">bölüm 10</a> açıklıyor.</p>
+<p>Bana <a href="mailto:ahmet.altun60@gmail.com">ahmet.altun60@gmail.com</a> adresinden ulaşabilirsiniz.</p>
+<p>Bu politika Irondoku’nun Android sürümünü kapsar. Oyunun henüz iOS sürümü yok. Çıkarsa önce bu sayfa güncellenecek.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#on-device" aria-label="Bölüm 3, Telefonunuzda kalanlar: bu bölümün bağlantısı">3</a><h2 id="on-device">Telefonunuzda kalanlar</h2></div>
+<p class="reading reading-iron"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-iron"/></svg><span>Telefonunuzda kalır</span></p>
+<div class="body">
+<p>Oyun şunları telefonda, kendisine ayrılmış depolama alanına kaydeder:</p>
+<ul>
+<li>tamamladığınız seviyeler, yıldızlar, en iyi skorlar ve jetonlar</li>
+<li>günlük meydan okuma sonuçlarınız ve seriniz, sonsuz moddaki en iyi oyunlarınız</li>
+<li>yarım kalan oyunlar (sonra devam edebilmeniz için)</li>
+<li>dil, müzik, ses efektleri ve titreşim gibi ayarlarınız</li>
+<li>daha önce gördüğünüz ipuçları</li>
+<li>son tam ekran reklamların ne zaman gösterildiği ve o zamandan beri kaç seviye tamamladığınız (size gereğinden fazla reklam göstermemek için)</li>
+</ul>
+<p>Oyun bu dosyaları hiçbir yere yüklemez, ben de göremem.</p>
+<h3>Android’in kendi yedeği</h3>
+<p>Telefonunuzun ayarlarında yedekleme açıksa Android, oyunun dosyalarını Google Hesabınızın yedeğine ekleyebilir ve oyunu yeniden kurduğunuzda geri getirebilir. Bu yedek sizinle Google arasındadır; benim erişimim yoktur. Google, <a href="https://support.google.com/android/answer/2819582?hl=tr" rel="noopener">yedeklemenin nasıl çalıştığını ve nasıl kapatılacağını</a> anlatıyor.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#ads" aria-label="Bölüm 4, Reklamlar: bu bölümün bağlantısı">4</a><h2 id="ads">Reklamlar</h2></div>
+<p class="reading reading-rust"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-rust"/></svg><span>Reklam yüklenirken çıkar</span></p>
+<div class="body">
+<p>Irondoku ücretsizdir, çünkü Google AdMob reklamları gösterir: küçük bir banner, bazı seviyelerden sonra tam ekran bir reklam ve isterseniz ödül karşılığında izleyebileceğiniz reklamlar.</p>
+<h3>Reklam istenmeden önce</h3>
+<p>Oyun her açılışta Google’ın izin aracı User Messaging Platform’a, bulunduğunuz yerde izin formu gerekip gerekmediğini sorar. Her internet isteğinde olduğu gibi Google bu sırada IP adresinizi görür. Form gerekiyorsa, oyun herhangi bir reklam istemeden önce açılır. Verdiğiniz yanıt telefonunuzda saklanır. Süresi dolduğunda form size yeniden sorulur.</p>
+<h3>Google’ın reklam yazılımının topladıkları</h3>
+<p>Google, reklamları gösteren yazılım için <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener" hreflang="en">şu verileri sayıyor</a>:</p>
+<ul>
+<li>IP adresiniz (genel konumunuzu tahmin etmek için kullanılabilir)</li>
+<li>uygulamayı açma, dokunma ve video izleme gibi etkileşimleriniz</li>
+<li>çökme kayıtları, açılış süresi ve enerji kullanımı gibi teşhis bilgileri</li>
+<li>kimlikler: Android reklam kimliği, uygulama grubu kimliği (app set ID) ve varsa telefonda oturum açılmış hesaplarla ilgili diğer kimlikler</li>
+</ul>
+<p>Google bu verileri reklam, analiz ve sahtekârlığı önleme amacıyla kullandığını ve verilerin Google’a şifreli iletildiğini belirtiyor. Bu veriler bana gelmez. AdMob bana kaç reklam gösterildiği ve ne kadar gelir elde edildiği gibi, reklamlarla ilgili raporlar sunar.</p>
+<h3>Kişiselleştirilmiş olan ve olmayan reklamlar</h3>
+<p>Form gösterilir ve onaylarsanız reklamlar, Google’ın ilgi alanlarınız hakkında öğrendiklerine göre seçilebilir. Reddederseniz reklamlar geçmiş davranışlarınıza dayanmaz. Google yine de aynı reklamı ne sıklıkta gördüğünüzü sınırlamak ve gösterimleri saymak için kimlik kullanabilir, kimlik kullanmadan reklam gösterebilir ya da hiç göstermeyebilir. Bu <a href="https://support.google.com/admob/answer/7676680?hl=tr" rel="noopener">reklam türlerini</a> Google’ın yardım sayfalarında bulabilirsiniz.</p>
+<p>Form gösterilmeyen yerlerde reklamların kişiselleştirilip kişiselleştirilmeyeceğini telefonunuzun ve Google Hesabınızın ayarları belirler. Nasıl kapatacağınız <a href="#choices">bölüm 9</a>’da.</p>
+<p>Bir reklama dokunursanız oyundan çıkarsınız. Oradan sonra reklam verenin kendi gizlilik politikası geçerlidir.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#statistics" aria-label="Bölüm 5, Kullanım istatistikleri: bu bölümün bağlantısı">5</a><h2 id="statistics">Kullanım istatistikleri</h2></div>
+<p class="reading reading-steel"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-steel"/></svg><span>Yalnızca izin verirseniz çıkar</span></p>
+<div class="body">
+<p>İzin verirseniz oyun, nasıl oynandığını bana göstermek için Google Analytics for Firebase’i kullanır. Örneğin oyuncuların en çok hangi seviyede bıraktığını böyle görürüm.</p>
+<p>Oyunu kurduğunuzda kullanım istatistikleri ve çökme raporları kapalıdır. Oyunun içinde bunlara “evet” diyene kadar ikisi de gönderilmez; tek yanıt ikisini de kapsar. Reklam izin formunda seçtikleriniz bu “evet”in yerine geçmez.</p>
+<h3>Oyunun bildirdikleri</h3>
+<p>Oyunla ilgili olaylar, örneğin: bir seviyenin başlaması, tamamlanması ya da kaybedilmesi; seviyenin numarası, parçalarını belirleyen rastgele sayı, skor, yıldız, tur sayısı, süre, en uzun kombo ve seri, kaybedilme nedeni; bir parçanın patlaması ya da olgunlaşması, türü ve tahtanın doluluğu; bir güçlendiricinin kullanılması ve nasıl ödendiği; bir reklamın gösterilmesi ya da bitmesi; bir ipucunun gösterilmesi ya da tamamlanması; dilin değiştirilmesi; bir oturumun başlaması ya da bitmesi. Bunların hiçbirinde adınız, <span class="nb">e-posta</span> adresiniz ya da yazdığınız bir şey bulunmaz. Oyunda yazı yazılacak alan yoktur.</p>
+<h3>Google Analytics’in ekledikleri</h3>
+<ul>
+<li>bu kuruluma verilen rastgele bir numara (uygulama örneği kimliği)</li>
+<li>oyunun yapılandırması ve telefonunuzun ayarları izin veriyorsa Android reklam kimliği</li>
+<li>cihaz modeli, Android sürümü, dil ve uygulama sürümü</li>
+<li>IP adresinden çıkarılan ülke ve şehir gibi yaklaşık konum. Google, Analytics’in <a href="https://support.google.com/analytics/answer/6004245?hl=tr" rel="noopener">IP adreslerini kaydetmediğini ve saklamadığını</a> belirtiyor</li>
+<li>ilk açılış, oturum, görüntülenen ekran, güncelleme ve uygulamanın kaldırılması gibi standart olaylar</li>
+</ul>
+<p>Google, <a href="https://support.google.com/analytics/answer/9234069?hl=tr" rel="noopener">otomatik olayların</a> ve <a href="https://support.google.com/analytics/answer/9268042?hl=tr" rel="noopener">cihaz bilgilerinin</a> tam listesini yayımlıyor.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#crash-reports" aria-label="Bölüm 6, Çökme raporları: bu bölümün bağlantısı">6</a><h2 id="crash-reports">Çökme raporları</h2></div>
+<p class="reading reading-steel"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-steel"/></svg><span>Yalnızca izin verirseniz çıkar</span></p>
+<div class="body">
+<p>İzin verirseniz oyun çöktüğünde ya da beklenmedik bir hatayla karşılaştığında Firebase Crashlytics bir rapor gönderir. Raporları hatayı bulmak ve kaç kurulumu etkilediğini görmek için kullanırım. Siz izin verene kadar çökme raporu gönderilmez. Daha önceki bir çökmenin bilgileri telefonunuzda kalabilir; sonradan izin verirseniz saklanan bu raporlar da gönderilebilir.</p>
+<p>Raporda hatanın kodun neresinde oluştuğu, hata mesajı, saat, uygulama sürümü, telefonun modeli, Android sürümü, bellek ve depolama boyutu, telefonun root’lu olup olmadığı, ekranın yönü ve oyunun arka planda olup olmadığı yer alır. Bu kuruluma ait rastgele kimlikler de eklenir. İstatistikler çökme raporlarıyla birlikte açıldığı için raporda çökmeden hemen önceki ekranlar ve oyun olayları da yer alır. Adınız ya da <span class="nb">e-posta</span> adresiniz yer almaz. Google <a href="https://firebase.google.com/support/privacy#crash-stored-info" rel="noopener" hreflang="en">tam listeyi</a> yayımlıyor.</p>
+</div>
+</section>
+<section class="sec sec-wide">
+<div class="head"><a class="no" href="#data-table" aria-label="Bölüm 7, Bir bakışta veriler: bu bölümün bağlantısı">7</a><h2 id="data-table">Bir bakışta veriler</h2></div>
+<div class="body">
+<table class="data" role="table">
+<caption>Hangi veri, kim tarafından, neden işleniyor; reddedebilir misiniz ve ne kadar saklanıyor</caption>
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Veri</th><th role="columnheader" scope="col">Kim işliyor</th><th role="columnheader" scope="col">Ne için</th><th role="columnheader" scope="col">Reddedebilir misiniz?</th><th role="columnheader" scope="col">Saklama süresi</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row">
+<th role="rowheader" scope="row"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-iron"/></svg><span class="vh">Telefonunuzda kalır: </span><span>İlerleme, ayarlar, kayıtlı oyunlar, son reklamların kaydı</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kim işliyor</span>Telefonunuz; Android yedeklemesi açıksa Google Hesabınız da</td>
+<td role="cell"><span class="lab" aria-hidden="true">Ne için</span>Oyunu çalıştırmak ve kaldığınız yeri hatırlamak</td>
+<td role="cell"><span class="lab" aria-hidden="true">Reddedebilir misiniz?</span>Oynamak için gerekli. İstediğiniz zaman silebilirsiniz</td>
+<td role="cell"><span class="lab" aria-hidden="true">Saklama süresi</span>Uygulama verilerini temizleyene ya da oyunu kaldırana kadar. Google Hesabınızda yedek bir kopya kalabilir</td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-rust"/></svg><span class="vh">Reklam yüklenirken çıkar: </span><span>IP adresi, yaklaşık konum</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kim işliyor</span>Google</td>
+<td role="cell"><span class="lab" aria-hidden="true">Ne için</span>İzin formu gerekip gerekmediğini belirlemek, reklam göstermek, sahtekârlığı önlemek</td>
+<td role="cell"><span class="lab" aria-hidden="true">Reddedebilir misiniz?</span>Oyun internete bağlıyken hayır</td>
+<td role="cell"><span class="lab" aria-hidden="true">Saklama süresi</span>Google, reklam günlüklerindeki IP adresinin bir bölümünü 9 ay sonra siler</td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-rust"/></svg><span class="vh">Reklam yüklenirken çıkar: </span><span>Reklam kimliği, uygulama grubu kimliği, diğer cihaz ya da hesap kimlikleri</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kim işliyor</span>Google</td>
+<td role="cell"><span class="lab" aria-hidden="true">Ne için</span>Reklam seçmek, sınırlamak ve ölçmek, sahtekârlığı önlemek</td>
+<td role="cell"><span class="lab" aria-hidden="true">Reddedebilir misiniz?</span>Kısmen: gösterildiği yerde izin formundaki yanıtınızla ve Android’de reklam kimliğini silerek. Bu, diğer kimlikleri kaldırmaz</td>
+<td role="cell"><span class="lab" aria-hidden="true">Saklama süresi</span>Google’ın saklama kurallarına göre, <a href="#retention">bölüm 11</a></td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-rust"/></svg><span class="vh">Reklam yüklenirken çıkar: </span><span>Reklam etkileşimleri, reklam yazılımının teşhis bilgileri</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kim işliyor</span>Google</td>
+<td role="cell"><span class="lab" aria-hidden="true">Ne için</span>Reklamları ölçmek, sahtekârlığı önlemek, reklam yazılımını çalışır tutmak</td>
+<td role="cell"><span class="lab" aria-hidden="true">Reddedebilir misiniz?</span>İzin formundaki yanıtınıza bağlı</td>
+<td role="cell"><span class="lab" aria-hidden="true">Saklama süresi</span>Google’ın saklama kurallarına göre, <a href="#retention">bölüm 11</a></td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><span>İzin formundaki yanıtınız</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kim işliyor</span>Telefonunuz ve Google</td>
+<td role="cell"><span class="lab" aria-hidden="true">Ne için</span>Tercihinize uymak</td>
+<td role="cell"><span class="lab" aria-hidden="true">Reddedebilir misiniz?</span>Hayır: bu kayıt olmadan tercihiniz korunamaz</td>
+<td role="cell"><span class="lab" aria-hidden="true">Saklama süresi</span>Telefonda; siz değiştirene, süresi dolana ya da uygulama verilerini temizleyene kadar</td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-steel"/></svg><span class="vh">Yalnızca izin verirseniz çıkar: </span><span>Kullanım istatistikleri</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kim işliyor</span>Benim adıma Google</td>
+<td role="cell"><span class="lab" aria-hidden="true">Ne için</span>Oyunun nerede çok zor, çok kolay ya da anlaşılmaz olduğunu görmek</td>
+<td role="cell"><span class="lab" aria-hidden="true">Reddedebilir misiniz?</span>Evet: siz izin verene kadar kapalı</td>
+<td role="cell"><span class="lab" aria-hidden="true">Saklama süresi</span>Son oynayışınızdan sonra en çok iki ay, <a href="#retention">bölüm 11</a></td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-steel"/></svg><span class="vh">Yalnızca izin verirseniz çıkar: </span><span>Çökme raporları</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kim işliyor</span>Benim adıma Google</td>
+<td role="cell"><span class="lab" aria-hidden="true">Ne için</span>Hataları bulup düzeltmek</td>
+<td role="cell"><span class="lab" aria-hidden="true">Reddedebilir misiniz?</span>Evet: siz izin verene kadar kapalı</td>
+<td role="cell"><span class="lab" aria-hidden="true">Saklama süresi</span>90 gün, ardından silme başlar</td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><span>Bana yazarsanız <span class="nb">e-postanız</span></span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kim işliyor</span>Ben, bir Gmail hesabında</td>
+<td role="cell"><span class="lab" aria-hidden="true">Ne için</span>Size yanıt vermek</td>
+<td role="cell"><span class="lab" aria-hidden="true">Reddedebilir misiniz?</span>Evet: yazıp yazmamak size kalmış</td>
+<td role="cell"><span class="lab" aria-hidden="true">Saklama süresi</span>Talebiniz sonuçlanana ve yasal ispat yükümlülüğü bitene kadar</td>
+</tr>
+</tbody></table>
+</div>
+</section>
+<section class="sec sec-wide">
+<div class="head"><a class="no" href="#legal-grounds" aria-label="Bölüm 8, Amaçlar ve hukuki sebepler: bu bölümün bağlantısı">8</a><h2 id="legal-grounds">Amaçlar ve hukuki sebepler</h2></div>
+<div class="body">
+<p>Kişisel verinin her kullanımı hukuki bir sebebe dayanmalıdır. Benim dayandığım sebepler, <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&amp;MevzuatTur=1&amp;MevzuatTertip=5" rel="noopener">KVKK’nın</a> 5. ve <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" rel="noopener" hreflang="en">GDPR’ın</a> 6. maddesine göre şunlardır.</p>
+<p>Kişisel verileriniz, oyun ve oyundaki Google yazılımları aracılığıyla tamamen otomatik yollarla elde edilir. Bana <span class="nb">e-posta</span> yazarsanız verdiğiniz bilgiler, <span class="nb">e-posta</span> hizmeti üzerinden kısmen otomatik yollarla elde edilir.</p>
+<table class="data data--four" role="table">
+<caption>Her amacın hukuki sebebi</caption>
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Amaç</th><th role="columnheader" scope="col">Kapsamı</th><th role="columnheader" scope="col">KVKK</th><th role="columnheader" scope="col">GDPR</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row">
+<th role="rowheader" scope="row"><span>Oyunu çalıştırmak</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kapsamı</span>İlerlemenin ve ayarların telefonunuza kaydedilmesi</td>
+<td role="cell"><span class="lab" aria-hidden="true">KVKK</span>Sözleşme, <span class="nb">m. 5/2-c</span></td>
+<td role="cell"><span class="lab" aria-hidden="true">GDPR</span>Sözleşme, <span class="nb">m. 6/1-b</span></td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><span>İzin istemek ve yanıtınıza uymak</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kapsamı</span>Açılıştaki izin kontrolü ve saklanan yanıtınız</td>
+<td role="cell"><span class="lab" aria-hidden="true">KVKK</span>Hukuki yükümlülük, <span class="nb">m. 5/2-ç</span></td>
+<td role="cell"><span class="lab" aria-hidden="true">GDPR</span>Hukuki yükümlülük, <span class="nb">m. 6/1-c</span></td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><span>İzin formunun gösterildiği yerlerde reklam</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kapsamı</span>Formdaki tercihinize göre kişiselleştirilmiş reklamlar ve kimliklerin kullanımı</td>
+<td role="cell"><span class="lab" aria-hidden="true">KVKK</span>Açık rıza, <span class="nb">m. 5/1</span></td>
+<td role="cell"><span class="lab" aria-hidden="true">GDPR</span>Rıza, <span class="nb">m. 6/1-a</span></td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><span>Formun gösterilmediği yerlerde reklam</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kapsamı</span>Reklam istemek, göstermek ve ölçmek, sahtekârlığı önlemek; telefonunuzun ve Google Hesabınızın ayarları izin veriyorsa reklamları kişiselleştirmek</td>
+<td role="cell"><span class="lab" aria-hidden="true">KVKK</span>Meşru menfaat, <span class="nb">m. 5/2-f</span></td>
+<td role="cell"><span class="lab" aria-hidden="true">GDPR</span>Ücretsiz bir oyunun masrafını karşılamaya yönelik meşru menfaat, <span class="nb">m. 6/1-f</span></td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><span>Kullanım istatistikleri</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kapsamı</span>Bölüm 5’teki her şey</td>
+<td role="cell"><span class="lab" aria-hidden="true">KVKK</span>Açık rıza, <span class="nb">m. 5/1</span></td>
+<td role="cell"><span class="lab" aria-hidden="true">GDPR</span>Rıza, <span class="nb">m. 6/1-a</span></td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><span>Çökme raporları</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kapsamı</span>Bölüm 6’daki her şey</td>
+<td role="cell"><span class="lab" aria-hidden="true">KVKK</span>Açık rıza, <span class="nb">m. 5/1</span></td>
+<td role="cell"><span class="lab" aria-hidden="true">GDPR</span>Rıza, <span class="nb">m. 6/1-a</span></td>
+</tr>
+<tr role="row">
+<th role="rowheader" scope="row"><span>Mesajları yanıtlamak</span></th>
+<td role="cell"><span class="lab" aria-hidden="true">Kapsamı</span>Adresiniz ve yazdıklarınız</td>
+<td role="cell"><span class="lab" aria-hidden="true">KVKK</span>Meşru menfaat, <span class="nb">m. 5/2-f</span>; yasal başvurularda hukuki yükümlülük, <span class="nb">m. 5/2-ç</span></td>
+<td role="cell"><span class="lab" aria-hidden="true">GDPR</span>Meşru menfaat, <span class="nb">m. 6/1-f</span>; yasal başvurularda hukuki yükümlülük, <span class="nb">m. 6/1-c</span></td>
+</tr>
+</tbody></table>
+<div class="narrow"><p>Hukukun aradığı yerlerde rızanız, telefonunuzdaki kimliklerin okunmasını ve saklanmasını da kapsar. Bu verileri vermeniz için yasal bir zorunluluk yoktur. Ancak bir kısmı kaçınılmazdır: oyun ilerlemenizi telefona kaydetmek zorundadır ve internete bağlıyken Google IP adresinizi görür. Geri kalanını reddedebilirsiniz; bütün seviyeler size açık kalır; yalnızca, reklam yüklenemediğinde reklam karşılığı ödül sunulmaz. Hakkınızda hukuki ya da benzer ölçüde ciddi sonuç doğuran otomatik kararlar almam.</p></div>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#choices" aria-label="Bölüm 9, Tercihleriniz ve nasıl değiştireceğiniz: bu bölümün bağlantısı">9</a><h2 id="choices">Tercihleriniz ve nasıl değiştireceğiniz</h2></div>
+<div class="body">
+<h3>Oyunda</h3>
+<dl>
+<dt>Kullanım istatistikleri ve çökme raporları</dt><dd>Ayarlar’ı açıp anahtarı kapatın. Kullanım istatistikleri hemen durur. Çökme raporları en geç oyunu bir sonraki açışınızda durur.</dd>
+<dt>Reklamlar</dt><dd>Ayarlar’da “Gizlilik seçenekleri”ne dokunun. İzin formu yeniden açılır ve bütün yanıtlarınızı değiştirebilirsiniz. Bu düğme, bölgenizdeki kurallar gerektiriyorsa görünür.</dd>
+</dl>
+<h3>Android’de</h3>
+<dl>
+<dt>Reklam kimliği</dt><dd>Telefonun Ayarlar’ından Gizlilik’e, oradan Reklamlar’a girin. Kimliği burada sıfırlayabilir ya da silebilirsiniz. Silindikten sonra kimliği isteyen uygulamalara <a href="https://support.google.com/googleplay/android-developer/answer/6048248?hl=tr" rel="noopener">yalnızca sıfırlar gider</a>. Menü adları telefondan telefona biraz değişir.</dd>
+<dt>Google Hesabı</dt><dd><a href="https://myadcenter.google.com/" rel="noopener">Reklam Merkezim’de</a> kişiselleştirilmiş reklamları bütün hesabınız için kapatabilirsiniz.</dd>
+</dl>
+<p>Açık rızanızı istediğiniz zaman, verdiğiniz kadar kolay geri alabilirsiniz. Geri almanız, o ana kadarki işlemeyi hukuka aykırı hâle getirmez.</p>
+<p>Meşru menfaate dayandığım durumlarda itiraz etme hakkınız vardır. Reklamlar için reklam kimliğini silin ve kişiselleştirilmiş reklamları yukarıda anlatıldığı gibi kapatın. Reklamları tek bir telefon için kapatamam; reklam verisini tümüyle durdurmak için oyunu çevrimdışı oynamanız ya da kaldırmanız gerekir. Diğer konularda bana yazın.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#recipients" aria-label="Bölüm 10, Veriler kime, nereye gidiyor: bu bölümün bağlantısı">10</a><h2 id="recipients">Veriler kime, nereye gidiyor</h2></div>
+<div class="body">
+<p>Oyunun kendisi yalnızca Google’a veri gönderir. Google, reklam hizmeti aracılığıyla başka reklam şirketlerine de veri aktarabilir. Burada “Google”, hizmete ve ülkenize göre Google LLC, Google Ireland Limited ya da başka bir Google şirketidir. Google iki ayrı rolde çalışır:</p>
+<dl>
+<dt>Reklamlar</dt><dd>Google <a href="https://business.safety.google/adscontrollerterms/" rel="noopener" hreflang="en">bağımsız bir veri sorumlusudur</a>. Veriyi nasıl kullanacağına kendi <a href="https://policies.google.com/privacy?hl=tr" rel="noopener">gizlilik politikası</a> çerçevesinde kendisi karar verir ve <a href="https://policies.google.com/technologies/partner-sites?hl=tr" rel="noopener">uygulamalardan gelen bilgileri nasıl kullandığını</a> açıklar. Reklamın seçilmesine, gösterilmesine ve ölçülmesine başka reklam şirketleri de katılabilir; bunun için IP adresiniz ya da reklam kimliğiniz gibi verileri alabilirler. İzin formu gösterildiğinde bu şirketler formda adlarıyla yer alır. Google <a href="https://support.google.com/admob/answer/9012903?hl=tr" rel="noopener">bu iş ortaklarının listesini</a> de yayımlar.</dd>
+<dt>İstatistikler ve çökme raporları</dt><dd>Google burada <a href="https://firebase.google.com/support/privacy" rel="noopener" hreflang="en">veri işleyendir</a>; benim adıma ve bir veri işleme sözleşmesi kapsamında çalışır. Google ayrıca Firebase hizmetlerinin kullanımına ilişkin, IP adresi gibi bazı teknik verileri kendi gizlilik politikası kapsamında kullanır.</dd>
+</dl>
+<p>Bana veri verdiğim için değil, reklam gösterildiği için ödeme yapılır. Yine de bazı yasalar, örneğin ABD’nin çeşitli eyaletlerindekiler, reklam kimliğinin kişiselleştirilmiş reklamda kullanılmasını “satış” ya da “paylaşım” sayar. Bunu istemiyorsanız <a href="#choices">bölüm 9</a>’daki reklam tercihlerini kullanın.</p>
+<p>Bir mahkemeye ya da kamu kurumuna ancak yasa beni zorunlu tutarsa veri veririm.</p>
+<h3>Yurt dışına aktarım</h3>
+<p>Google’ın ABD dahil dünyanın birçok yerinde sunucusu var. Türkiye’deki kişiler için verilerin bu sunuculara gitmesi, KVKK’nın 9. maddesi anlamında yurt dışına aktarımdır. Avrupa Ekonomik Alanı, İsviçre ve Birleşik Krallık’taki kişiler için Google, Veri Gizliliği Çerçevesi’ne (Data Privacy Framework) ve diğer <a href="https://policies.google.com/privacy/frameworks?hl=tr" rel="noopener">veri aktarımı çerçevelerine</a> dayanıyor. İstatistikleri, çökme raporlarını ve <span class="nb">e-postalarınızı</span> ben Türkiye’de okurum. Avrupa Komisyonu Türkiye için <a href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en" rel="noopener" hreflang="en">yeterlilik kararı vermiş değil</a>.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#retention" aria-label="Bölüm 11, Veriler ne kadar saklanıyor: bu bölümün bağlantısı">11</a><h2 id="retention">Veriler ne kadar saklanıyor</h2></div>
+<div class="body">
+<dl>
+<dt>Telefonunuzda</dt><dd>İlerlemenizi sıfırlayana, uygulama verilerini temizleyene ya da oyunu kaldırana kadar. Android yedeklemesi açıksa Google Hesabınızda bir kopya kalabilir.</dd>
+<dt>Reklamlar</dt><dd>Google, sunucu günlüklerindeki reklam verilerini 9 ay sonra IP adresinin bir bölümünü, 18 ay sonra da çerez bilgilerini kaldırarak anonimleştirir. Bunu <a href="https://policies.google.com/technologies/retention?hl=tr" rel="noopener">verileri nasıl sakladığını anlattığı sayfada</a> açıklıyor.</dd>
+<dt>Kullanım istatistikleri</dt><dd>Irondoku, bir kuruluma bağlı verileri Google Analytics’te son oynayışınızdan sonra en çok <a href="https://support.google.com/analytics/answer/7667196?hl=tr" rel="noopener">iki&nbsp;ay</a> tutar. Süre dolunca Google bu verileri ayda bir yaptığı silme işleminde kendiliğinden siler. Seviye başına oyuncu sayısı gibi özet raporlar daha uzun kalır.</dd>
+<dt>Çökme raporları</dt><dd>Firebase Crashlytics raporları ve içlerindeki kimlikleri <a href="https://firebase.google.com/support/privacy" rel="noopener" hreflang="en">90&nbsp;gün</a> tutar, sonra sistemlerinden ve yedeklerinden silmeye başlar.</dd>
+<dt><span class="nb">E-postalar</span></dt><dd>Talebiniz sonuçlanana kadar; sonrasında yalnızca size nasıl yanıt verdiğimi yasal olarak göstermem gerekebilecek süre boyunca.</dd>
+</dl>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#security" aria-label="Bölüm 12, Güvenlik: bu bölümün bağlantısı">12</a><h2 id="security">Güvenlik</h2></div>
+<div class="body">
+<p>Oyunun dosyaları, Android’in diğer uygulamalara kapattığı özel depolama alanında durur. Google’ın reklam, istatistik ve çökme hizmetlerine giden veriler yolda şifrelenir. Tek başıma çalıştığım için istatistikleri, çökme raporlarını ve <span class="nb">e-postalarınızı</span> benden başka kimse okumaz.</p>
+<p>Hiçbir sistem tamamen güvenli değildir. Kişisel veriler hukuka aykırı yollarla başkalarının eline geçerse yetkili kurumlara ve etkilenen kişilere yasanın gerektirdiği şekilde bildirimde bulunurum. Oyuncuların iletişim bilgileri bende olmadığı için duyuruyu bu sayfada yaparım.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#children" aria-label="Bölüm 13, Çocuklar: bu bölümün bağlantısı">13</a><h2 id="children">Çocuklar</h2></div>
+<div class="body">
+<p>Irondoku 13 yaşından küçük çocuklara yönelik değildir.</p>
+<dl>
+<dt>Oyunun yaptıkları</dt><dd>Oynayan herkese reklam gösterir ve yaşınızı sormaz. Bu yüzden oynayanın çocuk olup olmadığını bilemez ve reklam isteklerini “çocuktan geliyor” diye işaretlemez.</dd>
+<dt>Oyunun yapmadıkları</dt><dd>Hesap, sohbet, profil ve satın alma yoktur. Oyunda bir şey yayımlamanın ya da başka bir oyuncuyla iletişim kurmanın yolu da yoktur.</dd>
+</dl>
+<p>AB’de bir kişinin bu tür veri işlemeye tek başına izin verebileceği yaş, ülkeye göre 13 ile 16 arasında değişir. Diğer ülkeler kendi sınırlarını belirler. Bu yaşın altındaki bir çocuk adına velisi ya da vasisi karar vermelidir.</p>
+<p>Çocuğunuz oynuyorsa izin formunu reddedin, istatistikleri ve çökme raporlarını kapalı bırakın ve o telefondaki reklam kimliğini silin. Çocuğunuzun verilerinin toplandığını düşünüyorsanız bana yazın. Nelerin nasıl silinebileceğini anlatırım.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#rights" aria-label="Bölüm 14, Haklarınız: bu bölümün bağlantısı">14</a><h2 id="rights">Haklarınız</h2></div>
+<div class="body">
+<p>KVKK’nın 11. maddesine göre şu haklara sahipsiniz:</p>
+<ul>
+<li>verilerinizin işlenip işlenmediğini öğrenmek ve bunlarla ilgili bilgi istemek</li>
+<li>neden işlendiklerini ve amacına uygun kullanılıp kullanılmadıklarını öğrenmek</li>
+<li>yurt içinde ya da yurt dışında kimlere aktarıldıklarını bilmek</li>
+<li>eksik ya da yanlışsa düzeltilmelerini, 7. maddedeki şartlarla silinmelerini ya da yok edilmelerini istemek</li>
+<li>düzeltme ve silmenin, verilerin aktarıldığı kişilere bildirilmesini istemek</li>
+<li>yalnızca otomatik analizle ortaya çıkan, aleyhinize bir sonuca itiraz etmek</li>
+<li>hukuka aykırı işleme yüzünden zarar görürseniz bunun giderilmesini istemek</li>
+</ul>
+<p>GDPR’a göre benden şunları isteyebilirsiniz:</p>
+<ul>
+<li>hakkınızda veri işleyip işlemediğimi söylememi ve verilerin bir kopyasını vermemi</li>
+<li>verileri düzeltmemi ya da silmemi</li>
+<li>kullanımlarını kısıtlamamı ya da size taşınabilir biçimde vermemi</li>
+<li>meşru menfaate dayandığım durumlarda işlemeyi durdurmamı</li>
+</ul>
+<p>Verdiğiniz açık rızayı da istediğiniz zaman geri alabilirsiniz.</p>
+<h3>Haklarınızı nasıl kullanırsınız</h3>
+<p><a href="mailto:ahmet.altun60@gmail.com">ahmet.altun60@gmail.com</a> adresine ne istediğinizi yazın. Ücret almadan, olabildiğince çabuk ve en geç 30 gün içinde yanıtlarım. GDPR kapsamındaki bir talep alışılmadık ölçüde karmaşıksa hukuk iki ay daha süre tanır; böyle bir durumda bunu ilk ay içinde size bildiririm. KVKK başvurunuzu da bu adrese gönderebilirsiniz; <span class="nb">e-posta</span> adresiniz bende önceden kayıtlı olmasa bile başvurunuzu kabul ederim. Başvuruda bulunması gereken bilgiler <a href="https://resmigazete.gov.tr/eskiler/2018/03/20180310-6.htm" rel="noopener">Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ’de</a> yazar.</p>
+<p>Oyunda hesap olmadığı için hangi kaydın size ait olduğunu çoğu zaman bilemem: kayıtlarda ad değil, rastgele numaralar vardır. Lütfen bana kimlik belgenizin kopyasını göndermeyin. Kayıtlarınızı bulmaya yarayacak bir bilginiz varsa yazın. Yoksa en hızlı yol <a href="#deletion">bölüm 15</a>’teki adımlardır.</p>
+<p>Google’ın bağımsız veri sorumlusu olarak tuttuğu veriler için <a href="https://policies.google.com/privacy?hl=tr#infochoices" rel="noopener">Google’ın gizlilik denetimlerini</a> de kullanabilirsiniz.</p>
+<h3 id="complaints">Şikâyet</h3>
+<p>Türkiye’de önce bana başvurmanız gerekir. Talebinizi reddedersem, yanıtım yetersiz kalırsa ya da süresinde yanıt vermezsem, yanıtımı öğrendiğiniz tarihten itibaren 30 gün ve her hâlde başvurunuzdan itibaren 60 gün içinde <a href="https://www.kvkk.gov.tr/" rel="noopener">Kişisel Verileri Koruma Kurulu’na</a> şikâyette bulunabilirsiniz.</p>
+<p>Avrupa Ekonomik Alanı’ndaysanız yaşadığınız, çalıştığınız ya da ihlalin gerçekleştiğini düşündüğünüz yerin veri koruma kurumuna şikâyette bulunabilirsiniz. Kurumların <a href="https://www.edpb.europa.eu/about-edpb/our-members_en" rel="noopener" hreflang="en">tam listesi</a> Avrupa Veri Koruma Kurulu’nun sitesindedir. Yetkili kurum Birleşik Krallık’ta Information Commissioner’s Office, İsviçre’de Federal Veri Koruma ve Bilgi Edinme Komiseri’dir (FDPIC). Önce bana yazmanız gerekmez.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#deletion" aria-label="Bölüm 15, Verilerinizi silmek: bu bölümün bağlantısı">15</a><h2 id="deletion">Verilerinizi silmek</h2></div>
+<div class="body">
+<ol role="list">
+<li><h3>Yalnızca ilerlemeniz</h3><p>Oyunda Ayarlar’ı açıp “İlerlemeyi sıfırla”ya dokunun. Yıldızlar, jetonlar, rekorlar, kayıtlı oyunlar ve gördüğünüz ipuçlarının kaydı silinir. Ayarlarınız ve son reklamların kaydı kalır.</p></li>
+<li><h3>Telefondaki her şey</h3><p>Android’de Ayarlar, Uygulamalar, Irondoku, Depolama yolunu izleyip verileri temizleyin ya da oyunu kaldırın. Android yedeklemesi açıksa oyunu yeniden kurduğunuzda eski bir kopya geri gelebilir; <a href="https://support.google.com/android/answer/2819582?hl=tr" rel="noopener">yedekleri</a> Google Hesabınızdan yönetebilirsiniz.</p></li>
+<li><h3>Gönderilenlerle bağınız</h3><p>Oyunu kaldırın. Yeniden kurarsanız istatistikler ve çökme raporları için normalde yeni rastgele numaralar verilir. Android’de reklam kimliğini de sıfırlayabilirsiniz; Google, Analytics’in rastgele numarasının <a href="https://support.google.com/analytics/answer/6004245?hl=tr" rel="noopener">onunla birlikte sıfırlandığını</a> belirtiyor.</p></li>
+<li><h3>Google’a ulaşmış olanlar</h3><p><a href="#retention">Bölüm 11</a>’deki süreler dolunca silinir. Anahtarı kapatmak yeni veriyi durdurur ama önceden gönderilenleri silmez. Daha erken silinmesini benden isteyebilirsiniz. Bunu ancak hangi kayıtların size ait olduğunu belirleyebilirsek yapabilirim; kayıtlarda ad bulunmadığı için bu çoğu zaman mümkün olmaz.</p></li>
+</ol>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#this-site" aria-label="Bölüm 16, Bu internet sitesi: bu bölümün bağlantısı">16</a><h2 id="this-site">Bu internet sitesi</h2></div>
+<div class="body">
+<p>Bu sayfalar çerez bırakmaz, hiçbir şey ölçmez ve başka sitelerden hiçbir şey yüklemez; yazı tipleri bile burada durur. Sayfalar GitHub Pages’te barındırılıyor. GitHub, güvenlik amacıyla <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noopener" hreflang="en">ziyaretçilerin IP adreslerini kaydeder</a>; bunun için kendi <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" hreflang="en">gizlilik bildirimi</a> geçerlidir. Bu kayıtlara benim erişimim yok.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#changes" aria-label="Bölüm 17, Bu politikadaki değişiklikler: bu bölümün bağlantısı">17</a><h2 id="changes">Bu politikadaki değişiklikler</h2></div>
+<div class="body">
+<p>Sürüm ve tarih sayfanın başında yazar. Oyun yeni bir veri işlemeye ya da veriyi yeni bir amaçla kullanmaya başlayacaksa bu sayfayı önceden güncellerim; hukuk gerektiriyorsa oyun sizden yeniden izin ister. Eski sürümler sayfanın <a href="https://github.com/biyonik/irondoku-privacy/commits" rel="noopener" hreflang="en">herkese açık değişiklik geçmişinde</a> durur.</p>
+<p>Politika Türkçe ve İngilizce olarak, aynı içerikle yayımlanır.</p>
+</div>
+</section>
+<section class="sec">
+<div class="head"><a class="no" href="#contact" aria-label="Bölüm 18, İletişim: bu bölümün bağlantısı">18</a><h2 id="contact">İletişim</h2></div>
+<div class="body">
+<p>Ahmet Altun, Irondoku’nun geliştiricisi<br><a href="mailto:ahmet.altun60@gmail.com">ahmet.altun60@gmail.com</a></p>
+<p>Türkçe ya da İngilizce yazabilirsiniz.</p>
+</div>
+</section>
+</main>
+</div>
+<footer class="foot">
+<p>Irondoku, Ahmet Altun’un oyunu</p>
+<p><a href="mailto:ahmet.altun60@gmail.com">ahmet.altun60@gmail.com</a></p>
+<p><a href="../assets/fonts/README.txt">Yazı tipi lisansları</a></p>
+<p><a href="#top">Başa dön</a></p>
+</footer>
+</body>
+</html>
