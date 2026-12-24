@@ -186,7 +186,8 @@
 <h3>What Google Analytics adds</h3>
 <ul>
 <li>a random number for this installation, called the app-instance ID</li>
-<li>the Android advertising ID, where the game’s setup and your phone’s settings allow it</li>
+<li>the Android advertising ID, unless you have deleted it on your phone. The game does not let Analytics use it to personalise ads</li>
+<li>where the installation came from, such as a Google Play search or a link</li>
 <li>device model, Android version, language and app version</li>
 <li>approximate location, such as country and city, derived from the IP address. Google states that Analytics <a href="https://support.google.com/analytics/answer/6004245?hl=en" rel="noopener">does not log or store IP addresses</a></li>
 <li>standard events, such as first opening, sessions, screens viewed, updates and removal of the app</li>
@@ -198,7 +199,8 @@
 <div class="head"><a class="no" href="#crash-reports" aria-label="Link to section 6, Crash reports">6</a><h2 id="crash-reports">Crash reports</h2></div>
 <p class="reading reading-steel"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-steel"/></svg><span>Leaves only if you agree</span></p>
 <div class="body">
-<p>If you agree, Firebase Crashlytics sends a report when the game crashes or meets an unexpected error. I use the reports to find the fault and to see how many installations it affects. Until you agree, no crash reports are sent. If you agree later, crash details stored on your phone before that are deleted first and are never sent.</p>
+<p>If you agree, Firebase Crashlytics sends a report when the game crashes, stops responding or meets an unexpected error. I use the reports to find the fault and to see how many installations it affects. Until you agree, no crash reports are sent. If you agree later, crash details stored on your phone before that are deleted first and are never sent.</p>
+<p>While crash reports are on, the game also sends a short message each time you start a session: the app and Android version, the phone’s make and model, the type of network connection and random identifiers. It lets me see what share of sessions end without a crash.</p>
 <p>A report contains the place in the code where the error happened, the error message, the time, the app version, the phone’s model, Android version, memory and storage size, whether the phone is rooted, the screen rotation and whether the game was in the background. It also carries random identifiers for this installation. Because statistics are switched on together with crash reports, a report also lists the screens and game events from just before the crash. It does not contain your name or email address. Google publishes <a href="https://firebase.google.com/support/privacy#crash-stored-info" rel="noopener">the full list</a>.</p>
 </div>
 </section>

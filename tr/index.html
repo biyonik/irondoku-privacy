@@ -186,7 +186,8 @@
 <h3>Google Analytics’in ekledikleri</h3>
 <ul>
 <li>bu kuruluma verilen rastgele bir numara (uygulama örneği kimliği)</li>
-<li>oyunun yapılandırması ve telefonunuzun ayarları izin veriyorsa Android reklam kimliği</li>
+<li>telefonunuzda silmediyseniz Android reklam kimliği. Oyun, Analytics’in bunu reklam kişiselleştirmede kullanmasına izin vermez</li>
+<li>kurulumun nereden geldiği, örneğin bir Google Play araması ya da bir bağlantı</li>
 <li>cihaz modeli, Android sürümü, dil ve uygulama sürümü</li>
 <li>IP adresinden çıkarılan ülke ve şehir gibi yaklaşık konum. Google, Analytics’in <a href="https://support.google.com/analytics/answer/6004245?hl=tr" rel="noopener">IP adreslerini kaydetmediğini ve saklamadığını</a> belirtiyor</li>
 <li>ilk açılış, oturum, görüntülenen ekran, güncelleme ve uygulamanın kaldırılması gibi standart olaylar</li>
@@ -198,7 +199,8 @@
 <div class="head"><a class="no" href="#crash-reports" aria-label="Bölüm 6, Çökme raporları: bu bölümün bağlantısı">6</a><h2 id="crash-reports">Çökme raporları</h2></div>
 <p class="reading reading-steel"><svg class="tile" aria-hidden="true" focusable="false"><use href="#tile-steel"/></svg><span>Yalnızca izin verirseniz çıkar</span></p>
 <div class="body">
-<p>İzin verirseniz oyun çöktüğünde ya da beklenmedik bir hatayla karşılaştığında Firebase Crashlytics bir rapor gönderir. Raporları hatayı bulmak ve kaç kurulumu etkilediğini görmek için kullanırım. Siz izin verene kadar çökme raporu gönderilmez. Sonradan izin verirseniz, daha önce telefonunuzda saklanmış çökme bilgileri önce silinir ve hiç gönderilmez.</p>
+<p>İzin verirseniz oyun çöktüğünde, yanıt vermediğinde ya da beklenmedik bir hatayla karşılaştığında Firebase Crashlytics bir rapor gönderir. Raporları hatayı bulmak ve kaç kurulumu etkilediğini görmek için kullanırım. Siz izin verene kadar çökme raporu gönderilmez. Sonradan izin verirseniz, daha önce telefonunuzda saklanmış çökme bilgileri önce silinir ve hiç gönderilmez.</p>
+<p>Çökme raporları açıkken oyun, her oturum başladığında da kısa bir bilgi gönderir: uygulama ve Android sürümü, telefonun markası ve modeli, ağ bağlantısının türü ve rastgele kimlikler. Bununla oturumların ne kadarının çökmeden bittiğini görürüm.</p>
 <p>Raporda hatanın kodun neresinde oluştuğu, hata mesajı, saat, uygulama sürümü, telefonun modeli, Android sürümü, bellek ve depolama boyutu, telefonun root’lu olup olmadığı, ekranın yönü ve oyunun arka planda olup olmadığı yer alır. Bu kuruluma ait rastgele kimlikler de eklenir. İstatistikler çökme raporlarıyla birlikte açıldığı için raporda çökmeden hemen önceki ekranlar ve oyun olayları da yer alır. Adınız ya da <span class="nb">e-posta</span> adresiniz yer almaz. Google <a href="https://firebase.google.com/support/privacy#crash-stored-info" rel="noopener" hreflang="en">tam listeyi</a> yayımlıyor.</p>
 </div>
 </section>
